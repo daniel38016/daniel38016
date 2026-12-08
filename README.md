@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Daniel Fekadu
 
-<!--
-**daniel38016/daniel38016** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Service Engineer working on AI/HPC data center hardware and fleet health in Memphis, TN.
 
-Here are some ideas to get you started:
+- Full-rack diagnostics and repair on NVIDIA GB200/GB300 NVL72 and H100 systems
+- Server and component-level troubleshooting: GPU trays, NVLink switch trays, networking and power
+- Linux-based diagnostics, structured cabling and fiber
+- Certifications: DCCA, CDFOS, CDCP
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+- **[GTA 7](https://github.com/daniel38016/gta7)**: a 3D open-city driving game in the browser (JavaScript + three.js), plus a terminal shooter in pure Bash. [Play it live](https://daniel38016.github.io/gta7/)
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/danielfekadu/)
